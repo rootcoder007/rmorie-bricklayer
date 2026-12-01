@@ -16,7 +16,7 @@
 #   apk add build-base gfortran R-dev
 # Pinned by digest; Dependabot moves the pin weekly, and apk upgrade below
 # takes the newest packages on every build.
-FROM cgr.dev/chainguard/wolfi-base@sha256:7974283557d272e72834dfae1a9a5b98b6bdfc90ecf88b352cf2778f15c5481d
+FROM cgr.dev/chainguard/wolfi-base@sha256:f451ed0bb366a673c00f8c785c525714aee443096c7e2376b7b98aa0b74c88d7
 
 # Wolfi sets no locale, so R would run in C; C.UTF-8 is built into glibc
 ENV LANG=C.UTF-8 LC_ALL=C.UTF-8
