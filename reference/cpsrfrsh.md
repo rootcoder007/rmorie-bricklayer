@@ -86,5 +86,5 @@ cpsrfrsh(d)$change     # the source has not changed since
 #> [1] "unchanged"
 
 try(cpsrfrsh(tempfile()))
-#> Error : cpsrfrsh: `dir` is not an existing directory: /tmp/Rtmpxg35cP/file1ea14b29cc58
+#> Error : cpsrfrsh: `dir` is not an existing directory: /tmp/Rtmp0axXly/file219f4215b127
 ```

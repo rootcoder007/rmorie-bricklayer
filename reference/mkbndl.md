@@ -147,7 +147,7 @@ for the manifest the analysis writes.
 proj <- file.path(tempdir(), "demo-project")
 mkbndlproj(proj, title = "Demo analysis", author = "A. Researcher")
 #> ╭── Bundle project ───────────────────────────────────────────────────────────╮
-#> │   Folder  /tmp/Rtmpxg35cP/demo-project                                      │
+#> │   Folder  /tmp/Rtmp0axXly/demo-project                                      │
 #> │   Files   config.json, data_provenance.json, analysis.R                     │
 #> │                                                                             │
 #> │   Edit config.json (who and what), data_provenance.json (the data file,     │
@@ -161,12 +161,12 @@ b
 #> ╭── Reproducibility bundle ───────────────────────────────────────────────────╮
 #> │   Project    demo-project                                                   │
 #> │   Zip        demo-project_v1.zip                                            │
-#> │   Folder     /tmp/Rtmpxg35cP                                                │
+#> │   Folder     /tmp/Rtmp0axXly                                                │
 #> │   Size       223.0 KB                                                       │
 #> │   Files      26                                                             │
 #> │   Data file  not inside                                                     │
-#> │   SHA-256    86fcf5356dc19d44c5ed98b9c875efb2a00f2ac3fe0424dfdd26cdd6550ece │
-#> │              70                                                             │
+#> │   SHA-256    05b1e39e90545943b35fc13f83ad9fd4fccd1146ef7921127716a9c35884cc │
+#> │              89                                                             │
 #> │                                                                             │
 #> │   Recipients unzip it and double-click START_HERE.command (macOS) or        │
 #> │   START_HERE.bat (Windows), or run ./start_here.sh (Linux).                 │
@@ -184,9 +184,9 @@ head(b$files)
 # the example shipped with the package
 otis <- mkbndl("otis-mrp", dest = tempdir(), overwrite = TRUE)
 otis$sha256
-#> [1] "a264a898312e70febc8d0bf9cd5ae599b23b75940fa3497379d9128b3919cb6b"
+#> [1] "e8baf61eeb476ae0dff3ed3973167b4d8c614fd8ae56bda6dc99214eaa84f68b"
 
 # an existing zip is kept unless overwrite = TRUE
 try(mkbndl(proj, dest = tempdir()))
-#> Error : /tmp/Rtmpxg35cP/demo-project_v1.zip exists: pass overwrite = TRUE to replace it
+#> Error : /tmp/Rtmp0axXly/demo-project_v1.zip exists: pass overwrite = TRUE to replace it
 ```

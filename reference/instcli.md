@@ -65,18 +65,18 @@ for the verbs.
 # into a scratch folder, so nothing on your PATH changes
 d <- file.path(tempdir(), "bin")
 p <- instcli(dir = d)
-#> Installed /tmp/Rtmpxg35cP/bin/rmoriebricklayer and /tmp/Rtmpxg35cP/bin/rmbl; add /tmp/Rtmpxg35cP/bin to your PATH
+#> Installed /tmp/Rtmp0axXly/bin/rmoriebricklayer and /tmp/Rtmp0axXly/bin/rmbl; add /tmp/Rtmp0axXly/bin to your PATH
 list.files(d)
 #> [1] "rmbl"             "rmoriebricklayer"
 readLines(p)[1:4]
 #> [1] "#!/bin/sh"                                                                                        
 #> [2] "# rmoriebricklayer: the rmoriebricklayer command line (written by rmoriebricklayer::instcli())"   
-#> [3] "# runs the package in /tmp/Rtmpxg35cP/temp_libpath1ea120adfe7f (pinned with .libPaths() inside R)"
+#> [3] "# runs the package in /tmp/Rtmp0axXly/temp_libpath219f10939b61 (pinned with .libPaths() inside R)"
 #> [4] "export RMBL_PROG=rmoriebricklayer"                                                                
 
 # one name only
 instcli(dir = d, name = "rmbl")
-#> Installed /tmp/Rtmpxg35cP/bin/rmbl; add /tmp/Rtmpxg35cP/bin to your PATH
+#> Installed /tmp/Rtmp0axXly/bin/rmbl; add /tmp/Rtmp0axXly/bin to your PATH
 if (FALSE) { # interactive()
 instcli()   # ~/.local/bin/rmoriebricklayer and ~/.local/bin/rmbl
 }

@@ -166,13 +166,13 @@ card
 #> │   orcid        0000-0002-1825-0097                                          │
 #> │   web          https://example.org/ada                                      │
 #> │   key          ML-DSA-44                                                    │
-#> │   fingerprint  D8DE D3B0 D3F2 83C5 A439 5BBB 4CB5 83C4 5F69 8C4B 2D55 0FCA  │
-#> │                01E3 3815 9FCF 1D9C                                          │
-#> │   issued       2026-11-20T20:23:02Z                                         │
-#> │   expires      2028-11-19T20:23:02Z                                         │
+#> │   fingerprint  FFFA F573 2650 EAAE 0884 3E36 69FB 2AC8 DF1F F202 C367 D392  │
+#> │                D876 2421 F96F 3B3B                                          │
+#> │   issued       2026-12-07T20:58:08Z                                         │
+#> │   expires      2028-12-06T20:58:08Z                                         │
 #> ╰─────────────────────────────────────────────────────────────────────────────╯
 card$fingerprint
-#> [1] "D8DE D3B0 D3F2 83C5 A439 5BBB 4CB5 83C4 5F69 8C4B 2D55 0FCA 01E3 3815 9FCF 1D9C"
+#> [1] "FFFA F573 2650 EAAE 0884 3E36 69FB 2AC8 DF1F F202 C367 D392 D876 2421 F96F 3B3B"
 
 # anyone, later: is this the card I was told about, and did it sign this?
 man <- mkmnf(list(project = "demo"), env = FALSE)
@@ -193,7 +193,7 @@ res$checks
 #> 1                                                                                    
 #> 2                                 an rmbl identity card, signed under its own context
 #> 3                               made by the holder of the card's key; unchanged since
-#> 4 valid 2026-11-20T20:23:02Z to 2028-11-19T20:23:02Z; checked at 2026-11-20T20:23:03Z
+#> 4 valid 2026-12-07T20:58:08Z to 2028-12-06T20:58:08Z; checked at 2026-12-07T20:58:08Z
 #> 5                                                                 0000-0002-1825-0097
 #> 6                                            the card's key is the one you were given
 #> 7                                              the attestation carries the card's key

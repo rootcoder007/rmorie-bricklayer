@@ -53,7 +53,7 @@ which uses this for its seeds.
 
 ``` r
 rndbytes(8)
-#> [1] c2 f4 9b e6 a9 9d 08 4b
+#> [1] 21 b2 64 b2 a5 78 65 b6
 
 # Independent between calls, unlike a seeded generator.
 identical(rndbytes(16), rndbytes(16))
@@ -69,7 +69,7 @@ identical(stats::runif(1), a)
 
 # As hex, for a seed argument.
 paste(format(rndbytes(4)), collapse = "")
-#> [1] "87b9c52f"
+#> [1] "536e9c04"
 
 try(rndbytes(0))
 #> Error : `n` must be a single integer between 1 and 1048576
