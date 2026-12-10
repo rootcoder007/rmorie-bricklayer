@@ -597,7 +597,7 @@ cpsrfrsh <- function(dir, allowfile = FALSE) {
 #' capsule unless absolute, is resolved with its symbolic links, and must be a
 #' file inside the capsule, inside the `allowfile` folder (the folder checked,
 #' for TRUE) or in the package's extdata (the template's example source); never
-#' under /proc, /sys or /dev. ponytail: resolved once and read after; a link
+#' under /proc, /sys or /dev. Resolved once and read after; a link
 #' swapped in between is not looked at again.
 #' @param src The source as the provenance names it.
 #' @param dir The capsule directory, always an allowed folder for the source.
@@ -1046,7 +1046,7 @@ cpsrfrsh <- function(dir, allowfile = FALSE) {
 #' The line of a JSON file a schema problem points at: the first line holding
 #' its last key.
 #'
-#' ponytail: the first line with that key, not a JSON-pointer walk; a key
+#' The first line with that key, not a JSON-pointer walk; a key
 #' repeated earlier in the file points there. NA when the problem names no key
 #' (a top-level one) or no line holds it.
 #' @param path The JSON file whose lines are searched for the problem's key.

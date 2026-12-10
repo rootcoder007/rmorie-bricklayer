@@ -1554,7 +1554,7 @@ plot.rmbl_opteffort <- function(
 #' @return A matrix, one row per y cell.
 #' @noRd
 .sr_datum_corridor <- function(xedg, yedg, sigma, center, end) {
-  # ponytail: along x or y only; an oblique corridor needs a 2-D integral
+  # Along x or y only; an oblique corridor needs a 2-D integral
   # over each cell
   hz <- center[2] == end[2]
   if (!hz && center[1] != end[1]) {
@@ -1729,7 +1729,7 @@ plot.rmbl_opteffort <- function(
 .sr_opt_lambda <- function(r, poc, area, W, effort, tol) {
   total <- function(lam) sum(ifelse(r / lam > 1, area / W * log(r / lam), 0))
   lo <- log(min(r[poc > 0])) - 50
-  # ponytail: rmorie's floor, lowered only for an effort it cannot hold (average
+  # rmorie's floor, lowered only for an effort it cannot hold (average
   # coverage above 50)
   while (total(exp(lo)) <= effort) {
     lo <- lo - 50

@@ -370,7 +370,7 @@ print.rmbl_progress <- function(x, ...) {
 #' @return An integer.
 #' @noRd
 .bl_num_colors_term <- function(con, positron, tty) {
-  # ponytail: a Positron console without ark's cli.default_num_colors is taken
+  # A Positron console without ark's cli.default_num_colors is taken
   # as 256 colours (cli's is_ansi_tty() says its console is ANSI); not checked
   # in a live Positron session
   if (positron && !isatty(con)) {

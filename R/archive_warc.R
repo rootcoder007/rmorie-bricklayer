@@ -149,7 +149,7 @@
   info = character(),
   meta = character()
 ) {
-  # ponytail: payload read whole into memory; stream it if captures over a few
+  # Payload read whole into memory; stream it if captures over a few
   # hundred MB matter
   body <- readBin(payload, "raw", file.size(payload))
   sha_hex <- sha256file(payload)

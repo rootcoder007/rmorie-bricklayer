@@ -1663,7 +1663,7 @@ format.rmbl_trc_progress <- function(x, ...) {
 #' @return The prop.trend.test() result.
 #' @noRd
 .rmbl_trend_test <- function(a, n, dose) {
-  # ponytail: with two levels the weighted fit inside prop.trend.test is exact
+  # With two levels the weighted fit inside prop.trend.test is exact
   # and stats warns "essentially perfect fit"; the chi-squared trend statistic
   # is still the right one, so only that warning is muffled.
   withCallingHandlers(
