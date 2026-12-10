@@ -90,8 +90,8 @@ signingkey <- pqckg(height = 3)
 signingkey
 #> ╭── Signing key (post-quantum) ───────────────────────────────────────────────╮
 #> │   scheme     xmss-sha256                                                    │
-#> │   root       e963bad5e502d862e068e6029d2a79ec6c36fdf331a2b2e2d5ff4d07c8d9f1 │
-#> │              ba                                                             │
+#> │   root       eae1b9b228b97ee6d18096004511337d1717f52018e8e6b36794b565d18b5a │
+#> │              1c                                                             │
 #> │   height     3                                                              │
 #> │   used       0 of 8 signatures                                              │
 #> │   remaining  8                                                              │
@@ -108,7 +108,7 @@ pub <- signpubkey(signingkey)
 pub
 #> ╭── Public verification key ─────────────────────────────────────────────────╮
 #> │   scheme  xmss-sha256                                                      │
-#> │   root    e963bad5e502d862e068e6029d2a79ec6c36fdf331a2b2e2d5ff4d07c8d9f1ba │
+#> │   root    eae1b9b228b97ee6d18096004511337d1717f52018e8e6b36794b565d18b5a1c │
 #> │   height  3                                                                │
 #> ╰────────────────────────────────────────────────────────────────────────────╯
 ```
@@ -451,7 +451,7 @@ plan <- prrgdecl(c(
 
 # a declared outcome that was not reported
 prrgchk(plan, "n_rows")
-#> ╭── Against the declaration of 2026-12-07T21:00:06Z: departures below ──╮
+#> ╭── Against the declaration of 2026-12-10T06:20:34Z: departures below ──╮
 #> │ ✖ NOT VERIFIED                                                        │
 #> │                                                                       │
 #> │   Declared  2                                                         │
@@ -469,7 +469,7 @@ prrgchk(plan, "n_rows")
 
 # statistics reported that were never declared
 prrgchk(plan, c("ate", "n_rows", "byyear", "byprecinct"))
-#> ╭── Against the declaration of 2026-12-07T21:00:06Z: departures below ──╮
+#> ╭── Against the declaration of 2026-12-10T06:20:34Z: departures below ──╮
 #> │ ✖ NOT VERIFIED                                                        │
 #> │                                                                       │
 #> │   Declared  2                                                         │
@@ -687,7 +687,7 @@ cpsbndlvrf(attr(b, "path"), dir, man = man)
 #> │   ✔    no_unlisted_files                                                    │
 #> │   ✔    attestation:attestation_complete                                     │
 #> │   ✔    attestation:manifest_digest                                          │
-#> │        2ad615fb161851df88f6c18131acc9c992406a7120c873bcca88c98d10f57d74     │
+#> │        1731a6972d083c696ace46c3a7efba22484848f722024a0f665ec8dee07c3a72     │
 #> │   ✔    attestation:signature                                                │
 #> │   ✔    manifest_digest                                                      │
 #> │        5f711161c72a5bcf5b5918d69a6a59fbe38ab9399dd140e9281cb9867d23826f     │
@@ -763,7 +763,7 @@ b <- mkbndl(proj, dest = tempdir(), data = csv, overwrite = TRUE)
 basename(b$path)
 #> [1] "my-study_v1_with_data.zip"
 b$sha256
-#> [1] "cd02cd8172ce1236b24ad57d0febe3f7e471dcb260f9715755b1c8febc13300d"
+#> [1] "d05b7730d8f49d8877c9b97a481be1c06931506dd551a699e327d24f86918c77"
 ```
 
 Send `b$sha256` separately from the zip: the reviewer checks it before

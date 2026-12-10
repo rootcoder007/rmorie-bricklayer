@@ -247,8 +247,8 @@ key <- pqckg(height = 2)
 key
 #> ╭── Signing key (post-quantum) ───────────────────────────────────────────────╮
 #> │   scheme     xmss-sha256                                                    │
-#> │   root       68e1a5aee1df21d33808bb39eda405667324fef0d6cb07d8c55bc28e582f1d │
-#> │              c0                                                             │
+#> │   root       07a2aec97ad5e1a58a04b352bf7893c5aa9b4b32e4cf8947e0a08ccdbd4e42 │
+#> │              f1                                                             │
 #> │   height     2                                                              │
 #> │   used       0 of 4 signatures                                              │
 #> │   remaining  4                                                              │
@@ -259,9 +259,9 @@ cpssign("a-manifest", key)
 #> ╭── Capsule signature ────────────────────────────────────────────────────────╮
 #> │   scheme     xmss-sha256                                                    │
 #> │   index      0                                                              │
-#> │   root       68e1a5aee1df21d33808bb39eda405667324fef0d6cb07d8c55bc28e582f1d │
-#> │              c0                                                             │
-#> │   signature  c3ca36030325610b78a3d87b0aa92b51... (2144 bytes)               │
+#> │   root       07a2aec97ad5e1a58a04b352bf7893c5aa9b4b32e4cf8947e0a08ccdbd4e42 │
+#> │              f1                                                             │
+#> │   signature  583b93fea033bc119848a86a0dc43a66... (2144 bytes)               │
 #> │   auth path  2 nodes                                                        │
 #> ╰─────────────────────────────────────────────────────────────────────────────╯
 options(op)

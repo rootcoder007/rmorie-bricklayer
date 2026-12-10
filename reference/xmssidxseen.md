@@ -70,9 +70,9 @@ key <- pqckg(height = 2)
 b <- cpsbndl(d, mkmnf(list(), env = FALSE), key)
 xmssidxseen(root)
 #>                key index              sig
-#> 1 32f6f52cd37f04a9     0 dc4079c39588def6
+#> 1 b07e035405a120a4     0 906a5acec21f69c2
 #>                                                           where reused
-#> 1 /tmp/Rtmp0axXly/capsules-219f2e891f07/one/capsule_bundle.json  FALSE
+#> 1 /tmp/RtmpftZOEP/capsules-2187686d34f5/one/capsule_bundle.json  FALSE
 
 # the same index signed again from a stale copy of the key: reused
 e <- file.path(root, "two")
@@ -87,6 +87,6 @@ xmssidxseen(root)[, c("index", "reused")]
 #> 2     0   TRUE
 
 try(xmssidxseen(tempfile()))
-#> Error : xmssidxseen: `path` is not an existing directory or bundle file: /tmp/Rtmp0axXly/file219f7c39dc07
+#> Error : xmssidxseen: `path` is not an existing directory or bundle file: /tmp/RtmpftZOEP/file218753f5924b
 options(op)
 ```

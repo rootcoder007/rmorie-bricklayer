@@ -82,7 +82,7 @@ env <- capenv(c("stats", "utils"))
 env$r_version
 #> [1] "4.6.2"
 env$os
-#> [1] "Linux 7.0.0-1018-aws"
+#> [1] "Linux 7.0.0-1020-azure"
 env$packages          # named list of versions
 #> $stats
 #> [1] "4.6.2"

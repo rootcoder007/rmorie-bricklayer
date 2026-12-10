@@ -164,8 +164,8 @@ att
 #> │   Context          <none>                                                   │
 #> │   Prehash          none                                                     │
 #> │   Note             counts as published                                      │
-#> │   Signed           2026-12-07T20:57:45Z                                     │
-#> │   Public key       908e1b14094be92ec1bc9cffdc40cb72... (1952 bytes)         │
+#> │   Signed           2026-12-10T06:17:50Z                                     │
+#> │   Public key       2376fbd338a0cf0ee2be4e4eb8fb81d6... (1952 bytes)         │
 #> │                                                                             │
 #> │   A signed claim that a manifest with this digest was attested by the       │
 #> │   holder of the key; check it against the manifest with cpschkatst().       │
